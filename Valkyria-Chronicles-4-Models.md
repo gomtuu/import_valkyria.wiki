@@ -117,7 +117,7 @@ This list is not comprehensive.
 | - | - |
 | `vld001*.mlx` | Aladdin Ballard |
 | `vld002*.mlx` | Norid Saarinen |
-| `vld003*.mlx` | Leonhardt Straunch |
+| `vld003*.mlx` | Leonhardt Strauch |
 | `vld011*.mlx` | Neige LePreton |
 | `vld012*.mlx` | Mabel Drake |
 | `vld021*.mlx` | Anonymous Squad E Male |
@@ -172,7 +172,7 @@ This list is not comprehensive.
 | `vlg001*.mlx` | André Dunois |
 | `vlg002*.mlx` | Aulard Abington |
 | `vlg011*.mlx` | Rebecca Longhurst |
-| `vlg012*.mlx` | Rita Ragwater |
+| `vlg012*.mlx` | Rita Raywater |
 | `vlg013*.mlx` | Eileen Blackwell |
 | `vlg021*.mlx` | Anonymous Squad E Male |
 | `vlg022*.mlx` | Anonymous Squad F Male |
