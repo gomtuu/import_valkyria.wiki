@@ -200,7 +200,7 @@ This list is not comprehensive.
 | File(s) | Contents |
 | - | - |
 | `vli001*.mlx` | Ragnarok |
-| `vli011*.mlx` | Karen Stewart |
+| `vli011*.mlx` | Karen Stuart |
 
 ## Vehicles
 
