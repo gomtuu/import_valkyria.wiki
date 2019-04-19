@@ -55,7 +55,7 @@ This list is not comprehensive.
 | `vlb106*.mlx` | Miles Arbeck |
 | `vlb107*.mlx` | Dan Bentley |
 | `vlb108*.mlx` | Ronald Albee |
-| `vlb109*.mlx` | Anonymous Male Ranger Corp Soldier |
+| `vlb109*.mlx` | Anonymous Male Ranger Corps Soldier |
 | `vlb110*.mlx` | Male Ranger Corps Soldier with Brown Hair, Beard, and Moustache |
 | `vlb112*.mlx` | Mika |
 | `vlb113*.mlx` | Civilian Man |
