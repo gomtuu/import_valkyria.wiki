@@ -255,6 +255,7 @@ If you only want the high-detail models, you can right-click the lower-detail `K
 | `omap_ground_*.mxe` | Operation Maps (Action Mode) |
 | `omap_ground_00_01_a.mxe` | Prologue - Milt Outskirts / Kane's Farm |
 | `opr_chapter_*.hmd` | Operation Maps (Command Mode) |
+| `set_chapter_*.hmd` | Operation Maps (Command Mode) - Sets of Objects Placed Throughout Map |
 
 ## Objects
 
@@ -394,6 +395,7 @@ If you only want the high-detail models, you can right-click the lower-detail `K
 | `obj1006.hmd` | Centurion Engineering Backdrop |
 | `obj_crest_canon_01.hmd` | 21 cm Howitzer |
 | `obj_crest_canon_01_b.hmd` | 21 cm Howitzer (Destroyed) |
+| `vm0*.hmd` | Various Objects (as named) |
 
 # Models in `DLC_001_EN.CPK` (A United Front with Squad 7)
 
