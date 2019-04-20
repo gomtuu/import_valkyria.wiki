@@ -25,6 +25,19 @@ This list is not comprehensive.
 
 ## Primary Characters
 
+Note: Many character model files contain multiple versions of the model at different levels of detail. If you import a character model file and some parts of the character look really blurry, that's why. Most often, the levels of detail are arranged in Blender's **Outliner** panel like this:
+
+* `HMDL-000` (Body)
+  * `KFMD-000` (High Detail)
+  * `KFMD-001` (Medium Detail)
+  * `KFMD-002` (Low Detail)
+  * `KFMD-003` (Very Low Detail: Hitbox?)
+* `HMDL-001` (Head)
+  * `KFMD-000` (High Detail)
+  * `KFMD-001` (Medium/Low Detail)
+
+If you only want the high-detail models, you can right-click the lower-detail `KFMD` objects and choose "Delete Hierarchy".
+
 | File(s) | Contents |
 | - | - |
 | `vla001*.mlx` | Claude Wallace |
