@@ -230,9 +230,12 @@ This list is not comprehensive.
 
 ## Maps
 
+**Warning:** Some maps take a very long time to import. On my computer, importing `evmap_ground_01_01_a.mxe` takes almost five minutes!
+
 | File(s) | Contents | 
 | - | - |
 | `evmap_ground_*.mxe` | Event Maps (Cutscenes) |
+| `evmap_ground_01_01_a.mxe` | Base Camp |
 | `evmap_ground_01_05_a.mxe` | Tent Interior | 
 | `evmap_ground_01_06_a.mxe` | Medical Tent Interior |
 | `evmap_ground_02_01_a.mxe` | Centurion Bridge |
