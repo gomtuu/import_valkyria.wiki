@@ -4,7 +4,7 @@
 
 If `import_valkyria` detects an unsupported texture, it will attempt to use an external program to convert the texture automatically. The program it attempts to use depends on your operating system. You will need to install this program in a specific location so `import_valkyria` can find it.
 
-If you do not install a texture converter, you will still be able to import *Valkyria Chronicles 4* models, but they may lack some or all of their textures.
+If you do not install a texture converter, ~~you will still be able to import *Valkyria Chronicles 4* models, but they may lack some or all of their textures.~~ you will see an error message when you try to import a model with unsupported textures.
 
 # Instructions
 
