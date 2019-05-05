@@ -353,9 +353,9 @@ If you only want the high-detail models, you can right-click the lower-detail `K
 | `obj202.hmd` | Cavalier |
 | `obj203.hmd` | Centurion |
 | `obj204.hmd` | Comet |
-| `obj205.hmd` | Imperial Tank |
-| `obj206.hmd` | Imperial Tank |
-| `obj207.hmd` | Imperial Tank |
+| `obj205.hmd` | Imperial Assault Tank (Kafer) |
+| `obj206.hmd` | Imperial Light Tank |
+| `obj207.hmd` | Imperial Ultimate Tank (Jubatus) |
 | `obj208.hmd` | Vulcan Procus |
 | `obj209.hmd` | Orcinus Magnus |
 | `obj210.hmd` | Lophius |
@@ -366,10 +366,10 @@ If you only want the high-detail models, you can right-click the lower-detail `K
 | `obj217.hmd` | Mounted Cannon |
 | `obj218.hmd` | Mounted Cannon |
 | `obj219.hmd` | Mounted Cannon |
-| `obj220.hmd` | Imperial Tank |
+| `obj220.hmd` | Elite Imperial Assault Tank (Kafer) |
 | `obj221.hmd` | Vulcan |
-| `obj222.hmd` | Imperial Tank |
-| `obj223.hmd` | Imperial Tank |
+| `obj222.hmd` | Imperial Medium Tank (Fatherland) |
+| `obj223.hmd` | Imperial Heavy Tank |
 | `obj224.hmd` | Cactus (White) |
 | `obj300.hmd` | Bricks |
 | `obj307.hmd` | Chunks of Ice |
